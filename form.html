@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Farm Finance Form</title>
+    <style>
+        body {
+            background: linear-gradient(120deg, #1f4037, #99f2c8);
+            font-family: Arial, sans-serif;
+            padding: 40px;
+        }
+
+        .container {
+            background-color: #ffffff;
+            max-width: 700px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c7a4b;
+        }
+
+        h3 {
+            color: #2c7a4b;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 5px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 12px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            margin-top: 25px;
+            width: 100%;
+            padding: 12px;
+            background-color: #2c7a4b;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #256b41;
+        }
+
+        .note {
+            font-size: 12px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🌾 Farm Finance Entry</h1>
+
+    <form action="/generate-pdf" method="post">
+
+        <h3>👨‍🌾 Farmer Details</h3>
+
+        <label>Farmer Name</label>
+        <input type="text" name="farmer_name" required>
+
+        <label>Crop Name</label>
+        <input type="text" name="crop_name" required>
+
+        <label>Season</label>
+        <input type="text" name="season" required>
+
+        <label>Total Acres</label>
+        <input type="number" name="acres" required>
+
+        <h3>💸 Expense Details</h3>
+        <p class="note">Use comma separated values</p>
+
+        <label>Categories</label>
+        <input type="text" name="expense_category">
+
+        <label>Amounts</label>
+        <input type="text" name="expense_amount">
+
+        <label>Dates</label>
+        <input type="text" name="expense_date">
+
+        <h3>💰 Income Details</h3>
+        <p class="note">Use comma separated values</p>
+
+        <label>Categories</label>
+        <input type="text" name="income_category">
+
+        <label>Amounts</label>
+        <input type="text" name="income_amount">
+
+        <label>Dates</label>
+        <input type="text" name="income_date">
+
+        <button type="submit">📄 Generate PDF Report</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
+
